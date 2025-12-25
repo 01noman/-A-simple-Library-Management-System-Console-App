@@ -1,0 +1,14 @@
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.exe
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.deps.json
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.runtimeconfig.json
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.dll
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\bin\Debug\net8.0\LibraryManagementSystem.pdb
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfoInputs.cache
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.AssemblyInfo.cs
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.dll
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\refint\LibraryManagementSystem.dll
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.pdb
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\LibraryManagementSystem.genruntimeconfig.cache
+E:\.Net Project\ASSIGNMENT\LibraryManagementSystem\obj\Debug\net8.0\ref\LibraryManagementSystem.dll
